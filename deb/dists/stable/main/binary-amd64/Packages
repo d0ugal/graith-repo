@@ -1,6 +1,22 @@
 Package: graith
 Priority: optional
 Section: 
+Installed-Size: 54495
+Maintainer: Dougal Matthews <dougal@dougalmatthews.com>
+Architecture: amd64
+Version: 0.73.35
+Filename: pool/main/g/graith/graith_0.73.35_linux_amd64.deb
+Size: 21058110
+MD5sum: c66fbd1b0650199226f43fee1f05fcde
+SHA1: b254552bb09eccdf9d38318fe783c7d32a07b941
+SHA256: 893bd2844d8fc3b5096765acade8eec0e66d7341b80eb28541b0158383b43216
+SHA512: fd27dd6de1bbe961b906bf3abf5fd151c021d1f61a56665128de4c7e4983e71df2bc6e502c6045e2f472e06ac79fa9f52586b2e04727aa807f0cf637b3ef9863
+Description: Terminal session manager for AI coding agents
+Homepage: https://github.com/d0ugal/graith
+
+Package: graith
+Priority: optional
+Section: 
 Installed-Size: 52327
 Maintainer: Dougal Matthews <dougal@dougalmatthews.com>
 Architecture: amd64
@@ -59,22 +75,6 @@ MD5sum: 8f6d18a99f4feba3485ff42b97bb4b68
 SHA1: c9124615412ecf8c53ab09eebf78aea217a6bcec
 SHA256: a01bf3cbcc8755d3ad5ea94bc1a5598b09e5ad5317a0d4044e1621bd2bf8de48
 SHA512: c5d2d2cb35dc490fdd92179f5fd90cd8d098d49438a938c5c225d5bab152627f8d10afc5f482b283cedd099923e5ca6d8d5160909397d268a05d9cf0a00a2d18
-Description: Terminal session manager for AI coding agents
-Homepage: https://github.com/d0ugal/graith
-
-Package: graith
-Priority: optional
-Section: 
-Installed-Size: 52390
-Maintainer: Dougal Matthews <dougal@dougalmatthews.com>
-Architecture: amd64
-Version: 0.73.26
-Filename: pool/main/g/graith/graith_0.73.26_linux_amd64.deb
-Size: 19909914
-MD5sum: 626d3ba43d6831b6e7e84b3b1a2cc8bc
-SHA1: 20451b6fd9f274e405e9d9624164f420de32c92c
-SHA256: bc3c6e8d938189f41328fa2e7eebf7f8b197d194a05bbfcf4d78d620b7d4b665
-SHA512: 3e254e027bf6969700bb14488229bf9bf7aa5e0b973bd872f1a8ec75ef67b0050f086271bcd29e787543609ba20401e98599ff7730299662f704062dfa8b6c70
 Description: Terminal session manager for AI coding agents
 Homepage: https://github.com/d0ugal/graith
 
